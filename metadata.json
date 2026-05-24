@@ -1,0 +1,6 @@
+{
+  "name": "Dynamic Report Application",
+  "description": "An automated analytics dashboard that connects to multiple enterprise data sources and generates custom visualizations and executive CFO insights using Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
